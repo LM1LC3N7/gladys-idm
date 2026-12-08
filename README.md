@@ -56,3 +56,5 @@ Register map: iDM "MODBUS TCP NAVIGATOR 10" (812663 Rev.0, table of 2025-06-18),
 ## License
 
 Apache-2.0, see [LICENSE](LICENSE).
+
+iDM and its logo are trademarks of iDM Energiesysteme GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by iDM Energiesysteme GmbH.

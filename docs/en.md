@@ -120,3 +120,5 @@ Gladys never starts the heat pump again by itself.
   address would not be detected.
 - Writing the photovoltaic surplus, the room-by-room zones, cascades, boosters and thermal energy are
   not supported yet.
+
+iDM and its logo are trademarks of iDM Energiesysteme GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by iDM Energiesysteme GmbH.

@@ -130,3 +130,5 @@ Gladys ne remet jamais la pompe à chaleur en marche toute seule.
   serait pas détecté.
 - L’écriture du surplus photovoltaïque, les zones de régulation pièce par pièce, la cascade, les
   booster et l’énergie thermique ne sont pas encore pris en charge.
+
+iDM et son logo sont des marques de iDM Energiesysteme GmbH. Cette intégration est non officielle, sans lien avec iDM Energiesysteme GmbH ni approuvée par iDM Energiesysteme GmbH.

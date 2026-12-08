@@ -63,6 +63,8 @@ to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; logo of https://www.idm-energie.at/ (https://www.idm-energie.at/wp-content/uploads/2020/03/iDM-Logo_DE_Energiefamilie.png, 1181x1335, the PNG version of the header logo with its 'Die Energiefamilie' line, black square, put on a dark card, copied as is to assets/logo.png; the header itself serves a 160x160 JPG, not accepted by logo-cover.sh); no terms, brand or press page found (imprint, privacy, AGB and warranty terms only); holder read in the imprint: iDM Energiesysteme GmbH, Matrei in Osttirol.
+
 - **Version 0.1.0 set by hand** in `package.json`, `package-lock.json`, the
   manifest and `docker_image` (`ghcr.io/lm1lc3n7/gladys-idm:0.1.0`); the
   first patch release gives 0.1.1. The manifest test checks the semver shape

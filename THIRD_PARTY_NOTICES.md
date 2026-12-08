@@ -61,3 +61,5 @@ SOFTWARE.
 `test/kit/` is copied from gladys-testkit (Apache-2.0, same author as this
 integration): fake TCP device and clocks, used by the tests only, not in the
 image.
+
+iDM and its logo are trademarks of iDM Energiesysteme GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by iDM Energiesysteme GmbH.
